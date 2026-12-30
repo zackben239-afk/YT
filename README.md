@@ -1,0 +1,3 @@
+# VIDAA YTB för Render
+Bygger på Allowsik/vidaa-ytb 0.8.4, GPLv3. Ändringar 2026-12-30: svensk inloggning och Node-server för Render. Använd din ursprungliga ZIP för originalkoden.
+Lägg mappens innehåll i ett eget privat GitHub-projekt. Skapa Web Service i Render med Node, byggkommando node --version och startkommando node server.js. Välj Free. Sätt VIDAA_ACCESS_CODE till ett långt unikt lösenord i Render, aldrig i GitHub. Hälsokontroll /health. Öppna din https-adress på TV:n. Testa som gäst. Start kan ta en minut efter vila. Undvik att lägga in kort. Kontrollera trafikgränser. Radera tjänsten när du är klar.
